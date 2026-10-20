@@ -7,15 +7,44 @@
 
 Use Python 3.8.
 
-Install the predictor:
+Download the repository:
 
-```bash
-pip install https://github.com/loschmidt/aggreprot-predictor/archive/refs/heads/main.zip
-```
+~~~ bash
+git clone https://github.com/loschmidt/aggreprot-predictor.git
+~~~
+
+Extract model files to the cloned repository:
+
+~~~ bash
+unzip nnap-data.zip -d aggreprot-predictor/
+~~~
+
+Check that data was properly extracted in correct path:
+
+~~~ bash
+find aggreprot-predictor/nnap/data -maxdepth 3
+~~~
+
+It should produce:
+
+~~~
+aggreprot-predictor/nnap/data
+aggreprot-predictor/nnap/data/Atomic.csv
+aggreprot-predictor/nnap/data/models
+aggreprot-predictor/nnap/data/models/sequential
+aggreprot-predictor/nnap/data/models/sequential/saved_model
+aggreprot-predictor/nnap/data/models/sequential/hdf5
+~~~
+
+Then install the predictor:
+
+~~~ bash
+pip3.8 install ./aggreprot-predictor/
+~~~
 
 Run the predictor:
 
-```bash
+~~~ bash
 aggreprot-predictor predict-sequential-batch --out-dir out sequences.fa
-```
+~~~
 
