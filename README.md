@@ -7,6 +7,16 @@
 
 Use Python 3.8.
 
+If you don't have Python 3.8, install it with conda (Miniforge):
+  
+~~~ bash
+wget https://github.com/conda-forge/miniforge/releases/latest/download/Miniforge3-Linux-x86_64.sh
+bash Miniforge3-Linux-x86_64.sh -b -p ~/miniforge3
+source ~/miniforge3/bin/activate
+conda create -y -n aggreprot python=3.8
+conda activate aggreprot
+~~~
+
 Download the repository:
 
 ~~~ bash
@@ -39,7 +49,7 @@ aggreprot-predictor/nnap/data/models/sequential/hdf5
 Then install the predictor:
 
 ~~~ bash
-pip3.8 install ./aggreprot-predictor/
+pip3 install ./aggreprot-predictor/
 ~~~
 
 Run the predictor:
