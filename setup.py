@@ -13,7 +13,7 @@ setuptools.setup(
     packages=["nnap"],
     package_data={"nnap": [
         nnap.SEQ_FILE,
-        nnap.SEQ_MODEL_DIR + "/*",
+        nnap.SEQ_MODEL_DIR + "/*.hdf5",
     ]},
     classifiers=[
         "Programming Language :: Python :: 3 :: Only",
