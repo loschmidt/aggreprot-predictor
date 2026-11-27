@@ -23,7 +23,12 @@ Download the repository:
 git clone https://github.com/loschmidt/aggreprot-predictor.git
 ~~~
 
-Extract model files to the cloned repository:
+Check model data and extract model files to the cloned repository:
+
+~~~ bash
+md5sum nnap-data.zip
+# 48b2e1b1056e430f152b9918a5fcbd48
+~~~
 
 ~~~ bash
 unzip nnap-data.zip -d aggreprot-predictor/
